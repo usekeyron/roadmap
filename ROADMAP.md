@@ -8,7 +8,7 @@
 
 ## Day log
 
-### Day 1 — 18.12.2026
-- [x] Created roadmap repository
-- [x] Added README, ROADMAP, labels, milestones
-- Next: define the `kryon run` / `repl` / `check` commands for Q1
+### Day 2 — 19.12.2026
+- [x] Decided to rewrite the interpreter from Python to C
+- [x] Added issues 13-15 (C port, build and CI, parity tests)
+- Next: set up the C build and write the first lexer tests  
