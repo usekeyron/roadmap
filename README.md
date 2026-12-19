@@ -2,7 +2,8 @@
 
 The public plan for **Kryon** in 2027: the CLI, language features, tooling, and everything around them.
 
-> Kryon is an original programming language (`.kry` files). It is currently **pre-alpha (v0.0.1)** and runs on a tree-walking interpreter written in Python.
+> Kryon is an original programming language (`.kry` files). It is currently **pre-alpha (v0.0.1)**.
+> The reference interpreter is being rewritten in **C**; the original Python prototype stays as a reference until the C version matches it.
 
 This repository holds plans, not code. It shows where Kryon is going, what ships next, and how you can help.
 
