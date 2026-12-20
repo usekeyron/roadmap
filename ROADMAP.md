@@ -8,7 +8,8 @@
 
 ## Day log
 
-### Day 2 — 19.12.2026
-- [x] Decided to rewrite the interpreter from Python to C
-- [x] Added issues 13-15 (C port, build and CI, parity tests)
-- Next: set up the C build and write the first lexer tests  
+### Day 3 — 20.12.2026
+- [x] C project skeleton and Makefile
+- [x] Lexer started (tokens, main loop)
+- [x] First lexer tests
+- Next: parser basics and the first sanitizer run in CI
