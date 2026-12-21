@@ -8,8 +8,9 @@
 
 ## Day log
 
-### Day 3 — 20.12.2026
-- [x] C project skeleton and Makefile
-- [x] Lexer started (tokens, main loop)
-- [x] First lexer tests
-- Next: parser basics and the first sanitizer run in CI
+### Day 4 — 21.12.2026
+- [x] `kryon` binary: --version, --help, tokens, parse
+- [x] GitHub Actions CI (Linux, macOS)
+- [x] Parser: expressions, precedence, unary, let / let mut
+- [x] Parser tests: 28 checks
+- Next: evaluator for expressions, `kryon run` on simple files
