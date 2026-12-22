@@ -8,9 +8,9 @@
 
 ## Day log
 
-### Day 4 — 21.12.2026
-- [x] `kryon` binary: --version, --help, tokens, parse
-- [x] GitHub Actions CI (Linux, macOS)
-- [x] Parser: expressions, precedence, unary, let / let mut
-- [x] Parser tests: 28 checks
-- Next: evaluator for expressions, `kryon run` on simple files
+### Day 5 — 22.12.2026
+- [ ] Values and evaluator: int, float, bool
+- [ ] Variables: let / let mut, runtime errors with line and column
+- [ ] `kryon run file.kry`
+- [ ] First parity tests (.kry files with expected output)
+- Next: assignment to mut variables, `kryon check`
