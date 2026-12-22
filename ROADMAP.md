@@ -9,8 +9,8 @@
 ## Day log
 
 ### Day 5 — 22.12.2026
-- [ ] Values and evaluator: int, float, bool
-- [ ] Variables: let / let mut, runtime errors with line and column
-- [ ] `kryon run file.kry`
-- [ ] First parity tests (.kry files with expected output)
+- [x] Values and evaluator: int, float, bool
+- [x] Variables: let / let mut, runtime errors with line and column
+- [x] `kryon run file.kry`
+- [x] First parity tests (.kry files with expected output)
 - Next: assignment to mut variables, `kryon check`
