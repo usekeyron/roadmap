@@ -8,9 +8,8 @@
 
 ## Day log
 
-### Day 5 — 22.12.2026
-- [x] Values and evaluator: int, float, bool
-- [x] Variables: let / let mut, runtime errors with line and column
-- [x] `kryon run file.kry`
-- [x] First parity tests (.kry files with expected output)
-- Next: assignment to mut variables, `kryon check`
+### Day 6 — 23.12.2026
+- [ ] `kryon check` for one or more files
+- [ ] String literals and escapes in the parser and evaluator
+- [ ] Windows build in CI
+- Next: `kryon repl`
