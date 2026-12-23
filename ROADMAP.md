@@ -9,7 +9,7 @@
 ## Day log
 
 ### Day 6 — 23.12.2026
-- [ ] `kryon check` for one or more files
-- [ ] String literals and escapes in the parser and evaluator
-- [ ] Windows build in CI
+- [x] `kryon check` for one or more files
+- [x] String literals and escapes in the parser and evaluator
+- [x] Windows build in CI
 - Next: `kryon repl`
