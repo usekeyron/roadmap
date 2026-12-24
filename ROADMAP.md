@@ -52,7 +52,7 @@ Some of this work started early, in December 2026.
 ## Day log
 
 ### Day 7 — 24.12.2026
-- [ ] Push README.md and ROADMAP.md
-- [ ] String literals
-- [ ] Windows build in CI
+- [x] Push README.md and ROADMAP.md
+- [x] String literals
+- [x] Windows build in CI
 - Next week: `kryon repl`
