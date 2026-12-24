@@ -1,15 +1,58 @@
-# Roadmap 2027
+# Kryon Roadmap 2027
+
+Plans, not promises: dates and scope will change as Kryon grows.
 
 ## Quarters
-- **Q1** — CLI foundation (v0.1)
-- **Q2** — Language features (v0.2)
-- **Q3** — Tooling (v0.3)
-- **Q4** — Stabilization (v0.5)
+
+| Quarter | Focus | Target |
+|---------|-------|--------|
+| Q1 (Jar-Mar) | CLI foundation and the C interpreter | `v0.1` |
+| Q2 (Apr-Jun) | Language features | `v0.2` |
+| Q3 (Jul-Sep) | Tooling | `v0.3` |
+| Q4 (Oct-Dec) | Stabilization | `v0.5` |
+
+## Q1: CLI foundation (`v0.1`)
+
+Some of this work started early, in December 2026.
+
+- [x] Lexer, parser, and evaluator in C
+- [x] `kryon run`
+- [x] `kryon check` (syntax only)
+- [x] `kryon --version` and `kryon --help`
+- [x] Errors with line and column
+- [ ] Srting literals
+- [ ] `kryon repl`
+- [ ] `kryon new`
+- [ ] CI on Windows (Linux and macOS workflow is written)
+- [ ] Output parity with the Python prototype
+
+## Q2: Language features (`v0.2`)
+
+- [ ] Modules and `import`
+- [ ] `enum` and `match`
+- [ ] `Result` / `Option` for error handling
+- [ ] Standard library v1: `io`, `fs`, `string`, `math`, `collections`
+- [ ] `kryon fmt` and `kryon test`
+
+## Q3: Tooling (`v0.3`)
+
+- [ ] Bytecode VM in C
+- [ ] Language server (LSP) and VS Code extension release
+- [ ] Linguist submission
+- [ ] `kryon pkg` prototype
+
+## Q4: Stabilization (`v0.5`)
+
+- [ ] Documentation site and `kryon doc`
+- [ ] Online playground
+- [ ] Benchmarks
+- [ ] Draft language specification
+- [ ] Road to 1.0
 
 ## Day log
 
-### Day 6 — 23.12.2026
-- [x] `kryon check` for one or more files
-- [x] String literals and escapes in the parser and evaluator
-- [x] Windows build in CI
-- Next: `kryon repl`
+### Day 7 — 24.12.2026
+- [ ] Push README.md and ROADMAP.md
+- [ ] String literals
+- [ ] Windows build in CI
+- Next week: `kryon repl`

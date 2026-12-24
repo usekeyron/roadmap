@@ -2,8 +2,7 @@
 
 The public plan for **Kryon** in 2027: the CLI, language features, tooling, and everything around them.
 
-> Kryon is an original programming language (`.kry` files). It is currently **pre-alpha (v0.0.1)**.
-> The reference interpreter is being rewritten in **C**; the original Python prototype stays as a reference until the C version matches it.
+> Kryon is an original programming language (`.kry` files). It is currently **pre-alpha (v0.0.1)**. The first prototype was a tree-walking interpreter written in Python. Starting on Day 2 of this roadmap, the implementation moves to **C**.
 
 This repository holds plans, not code. It shows where Kryon is going, what ships next, and how you can help.
 
@@ -17,6 +16,7 @@ This repository holds plans, not code. It shows where Kryon is going, what ships
 | **Q4** | Stabilization | `v0.5` |
 
 ### Q1: CLI foundation
+- Port the implementation from Python to C, with a C build system and parity tests
 - `kryon run`, `kryon repl`, `kryon --version`, `kryon --help`
 - Clear error messages with line and column
 - `kryon new` (project template) and `kryon check` (validate without running)
@@ -29,7 +29,7 @@ This repository holds plans, not code. It shows where Kryon is going, what ships
 - `kryon fmt` and `kryon test`
 
 ### Q3: Tooling
-- Bytecode VM to replace the tree-walking interpreter
+- Bytecode VM (in C) to replace the tree-walking interpreter
 - Language server (LSP) and a published VS Code extension
 - Linguist submission for GitHub syntax highlighting
 - `kryon pkg` package manager prototype
