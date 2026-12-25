@@ -20,10 +20,10 @@ Some of this work started early, in December 2026.
 - [x] `kryon check` (syntax only)
 - [x] `kryon --version` and `kryon --help`
 - [x] Errors with line and column
-- [ ] Srting literals
+- [x] Srting literals
 - [ ] `kryon repl`
 - [ ] `kryon new`
-- [ ] CI on Windows (Linux and macOS workflow is written)
+- [x] CI on Windows (Linux and macOS workflow is written)
 - [ ] Output parity with the Python prototype
 
 ## Q2: Language features (`v0.2`)
@@ -51,8 +51,8 @@ Some of this work started early, in December 2026.
 
 ## Day log
 
-### Day 7 — 24.12.2026
-- [x] Push README.md and ROADMAP.md
-- [x] String literals
-- [x] Windows build in CI
-- Next week: `kryon repl`
+### Day 8 — 25.12.2026
+- [ ] `kryon repl`: persistent variables, errors do not end the session 
+- [ ] Multi-line input, `:quit` and Ctrl+D
+- [ ] REPL tests
+- Next week: `kryon new`
