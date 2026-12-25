@@ -21,7 +21,7 @@ Some of this work started early, in December 2026.
 - [x] `kryon --version` and `kryon --help`
 - [x] Errors with line and column
 - [x] Srting literals
-- [ ] `kryon repl`
+- [x] `kryon repl`
 - [ ] `kryon new`
 - [x] CI on Windows (Linux and macOS workflow is written)
 - [ ] Output parity with the Python prototype
@@ -52,7 +52,7 @@ Some of this work started early, in December 2026.
 ## Day log
 
 ### Day 8 — 25.12.2026
-- [ ] `kryon repl`: persistent variables, errors do not end the session 
-- [ ] Multi-line input, `:quit` and Ctrl+D
-- [ ] REPL tests
+- [x] `kryon repl`: persistent variables, errors do not end the session 
+- [x] Multi-line input, `:quit` and Ctrl+D
+- [x] REPL tests
 - Next week: `kryon new`
