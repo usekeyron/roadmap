@@ -51,8 +51,8 @@ Some of this work started early, in December 2026.
 
 ## Day log
 
-### Day 8 — 25.12.2026
-- [x] `kryon repl`: persistent variables, errors do not end the session 
-- [x] Multi-line input, `:quit` and Ctrl+D
-- [x] REPL tests
-- Next week: `kryon new`
+### Day 9 — 26.12.2026
+- [ ] `kryon new` with main.kry, README.md, .gitignore
+- [ ] Refuses existing folders and bad names
+- [ ] Tests for `kryon new`
+- Next: push, check Windows CI, Python output parity
