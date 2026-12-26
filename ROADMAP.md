@@ -22,7 +22,7 @@ Some of this work started early, in December 2026.
 - [x] Errors with line and column
 - [x] Srting literals
 - [x] `kryon repl`
-- [ ] `kryon new`
+- [x] `kryon new`
 - [x] CI on Windows (Linux and macOS workflow is written)
 - [ ] Output parity with the Python prototype
 
@@ -52,7 +52,7 @@ Some of this work started early, in December 2026.
 ## Day log
 
 ### Day 9 — 26.12.2026
-- [ ] `kryon new` with main.kry, README.md, .gitignore
-- [ ] Refuses existing folders and bad names
-- [ ] Tests for `kryon new`
+- [x] `kryon new` with main.kry, README.md, .gitignore
+- [x] Refuses existing folders and bad names
+- [x] Tests for `kryon new`
 - Next: push, check Windows CI, Python output parity
