@@ -24,7 +24,7 @@ Some of this work started early, in December 2026.
 - [x] `kryon repl`
 - [x] `kryon new`
 - [x] CI on Windows (Linux and macOS workflow is written)
-- [ ] Output parity with the Python prototype
+- [x] Output parity with the Python prototype
 
 ## Q2: Language features (`v0.2`)
 
@@ -52,8 +52,8 @@ Some of this work started early, in December 2026.
 ## Day log
 
 ### Day 10 — 28.12.2026
-- [ ] C port pushed and pull request opened
-- [ ] CI green on Linux, macOS, Windows
-- [ ] Compared output with the Python prototype
-- [ ] README.md and ROADMAP.md pushed
+- [x] C port pushed and pull request opened
+- [x] CI green on Linux, macOS, Windows
+- [x] Compared output with the Python prototype
+- [x] README.md and ROADMAP.md pushed
 - Next: close Q1 issues, plan `v0.1` release
