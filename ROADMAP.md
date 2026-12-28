@@ -51,8 +51,9 @@ Some of this work started early, in December 2026.
 
 ## Day log
 
-### Day 9 — 26.12.2026
-- [x] `kryon new` with main.kry, README.md, .gitignore
-- [x] Refuses existing folders and bad names
-- [x] Tests for `kryon new`
-- Next: push, check Windows CI, Python output parity
+### Day 10 — 28.12.2026
+- [ ] C port pushed and pull request opened
+- [ ] CI green on Linux, macOS, Windows
+- [ ] Compared output with the Python prototype
+- [ ] README.md and ROADMAP.md pushed
+- Next: close Q1 issues, plan `v0.1` release
