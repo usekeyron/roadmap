@@ -51,9 +51,8 @@ Some of this work started early, in December 2026.
 
 ## Day log
 
-### Day 10 — 28.12.2026
-- [x] C port pushed and pull request opened
-- [x] CI green on Linux, macOS, Windows
-- [x] Compared output with the Python prototype
-- [x] README.md and ROADMAP.md pushed
-- Next: close Q1 issues, plan `v0.1` release
+### Day 11 — 29.12.2026
+- [ ] C port pull request opened, CI checked
+- [ ] Language rules reviewed
+- [ ] docs/language.md written
+- Next: fix anything CI reports, then tag v0.1.0-alpha
