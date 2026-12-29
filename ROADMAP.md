@@ -15,20 +15,20 @@ Plans, not promises: dates and scope will change as Kryon grows.
 
 Some of this work started early, in December 2026.
 
-- [x] Lexer, parser, and evaluator in C
-- [x] `kryon run`
-- [x] `kryon check` (syntax only)
+- [x] Lexer, parser, and evaluator in C ([#13](https://github.com/usekeyron/roadmap/issues/13)]
+- [x] `kryon run` ([#5](https://github.com/usekeyron/roadmap/issues/5))
+- [x] `kryon check`, syntax only ([#7](https://github.com/usekeyron/roadmap/issues/7))
 - [x] `kryon --version` and `kryon --help`
 - [x] Errors with line and column
 - [x] Srting literals
-- [x] `kryon repl`
-- [x] `kryon new`
-- [x] CI on Windows (Linux and macOS workflow is written)
-- [x] Output parity with the Python prototype
+- [x] `kryon repl` ([#6](https://github.com/usekeyron/roadmap/issues/6))
+- [x] `kryon new` ([#8](https://github.com/usekeyron/roadmap/issues/8))
+- [ ] CI green on Linux, macOS, and Windows, workflow written ([#14](https://github.com/usekeyron/roadmap/issues/14))
+- [ ] Output parity with the Python prototype ([#15](https://github.com/usekeyron/roadmap/issues/15))
 
 ## Q2: Language features (`v0.2`)
 
-- [ ] Modules and `import`
+- [ ] Modules and `import` ([#1](https://github.com/usekeyron/roadmap/issues/1))
 - [ ] `enum` and `match`
 - [ ] `Result` / `Option` for error handling
 - [ ] Standard library v1: `io`, `fs`, `string`, `math`, `collections`
@@ -36,14 +36,14 @@ Some of this work started early, in December 2026.
 
 ## Q3: Tooling (`v0.3`)
 
-- [ ] Bytecode VM in C
-- [ ] Language server (LSP) and VS Code extension release
+- [ ] Bytecode VM in C ([#2](https://github.com/usekeyron/roadmap/issues/2))
+- [ ] Language server (LSP) and VS Code extension release ([#3](https://github.com/usekeyron/roadmap/issues/3))
 - [ ] Linguist submission
 - [ ] `kryon pkg` prototype
 
 ## Q4: Stabilization (`v0.5`)
 
-- [ ] Documentation site and `kryon doc`
+- [ ] Documentation site and `kryon doc` ([#4](https://github.com/usekeyron/roadmap/4))
 - [ ] Online playground
 - [ ] Benchmarks
 - [ ] Draft language specification
