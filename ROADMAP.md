@@ -52,7 +52,7 @@ Some of this work started early, in December 2026.
 ## Day log
 
 ### Day 11 — 29.12.2026
-- [ ] C port pull request opened, CI checked
-- [ ] Language rules reviewed
-- [ ] docs/language.md written
+- [x] C port pull request opened, CI checked
+- [x] Language rules reviewed
+- [x] docs/language.md written
 - Next: fix anything CI reports, then tag v0.1.0-alpha
