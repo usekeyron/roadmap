@@ -51,8 +51,8 @@ Some of this work started early, in December 2026.
 
 ## Day log
 
-### Day 11 — 29.12.2026
-- [x] C port pull request opened, CI checked
-- [x] Language rules reviewed
-- [x] docs/language.md written
-- Next: fix anything CI reports, then tag v0.1.0-alpha
+### Day 12 — 30.12.2026
+- [ ] CI green, C port merged
+- [ ] Version set to 0.1.0-alpha
+- [ ] Tag and pre-release published
+- Next: `if` / `else` and `while`
