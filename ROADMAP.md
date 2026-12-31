@@ -51,8 +51,9 @@ Some of this work started early, in December 2026.
 
 ## Day log
 
-### Day 12 — 30.12.2026
-- [x] CI green, C port merged
-- [x] Version set to 0.1.0-alpha
-- [x] Tag and pre-release published
-- Next: `if` / `else` and `while`
+### Day 13 — 31.12.2026
+- [ ] v0.1.0-alpha released
+- [ ] ROADMAP.md updated
+- [ ] String memory approach decided
+- [ ] RFC 0001: if / else and while
+- Next: Q1 begins (Day 14, 01.01.2027)
