@@ -52,7 +52,7 @@ Some of this work started early, in December 2026.
 ## Day log
 
 ### Day 14 - 01.01.2027
-- [ ] Reference-counted strings
-- [ ] No leaks or errors under
-- [ ] Pull request opened, CI green
+- [x] Reference-counted strings
+- [x] No leaks or errors under
+- [x] Pull request opened, CI green
 - Next: blocks and `if` / `else`
