@@ -23,7 +23,7 @@ Some of this work started early, in December 2026.
 - [x] Srting literals
 - [x] `kryon repl` ([#6](https://github.com/usekeyron/roadmap/issues/6))
 - [x] `kryon new` ([#8](https://github.com/usekeyron/roadmap/issues/8))
-- [ ] CI green on Linux, macOS, and Windows, workflow written ([#14](https://github.com/usekeyron/roadmap/issues/14))
+- [x] CI green on Linux, macOS, and Windows, workflow written ([#14](https://github.com/usekeyron/roadmap/issues/14))
 - [ ] Output parity with the Python prototype ([#15](https://github.com/usekeyron/roadmap/issues/15))
 
 ## Q2: Language features (`v0.2`)
@@ -52,8 +52,8 @@ Some of this work started early, in December 2026.
 ## Day log
 
 ### Day 13 — 31.12.2026
-- [ ] v0.1.0-alpha released
-- [ ] ROADMAP.md updated
-- [ ] String memory approach decided
-- [ ] RFC 0001: if / else and while
+- [x] v0.1.0-alpha released
+- [x] ROADMAP.md updated
+- [x] String memory approach decided
+- [x] RFC 0001: if / else and while
 - Next: Q1 begins (Day 14, 01.01.2027)
