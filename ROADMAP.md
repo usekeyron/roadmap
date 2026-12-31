@@ -51,9 +51,8 @@ Some of this work started early, in December 2026.
 
 ## Day log
 
-### Day 13 — 31.12.2026
-- [x] v0.1.0-alpha released
-- [x] ROADMAP.md updated
-- [x] String memory approach decided
-- [x] RFC 0001: if / else and while
-- Next: Q1 begins (Day 14, 01.01.2027)
+### Day 14 - 01.01.2027
+- [ ] Reference-counted strings
+- [ ] No leaks or errors under
+- [ ] Pull request opened, CI green
+- Next: blocks and `if` / `else`
