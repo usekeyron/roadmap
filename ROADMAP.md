@@ -51,8 +51,8 @@ Some of this work started early, in December 2026.
 
 ## Day log
 
-### Day 14 - 01.01.2027
-- [x] Reference-counted strings
-- [x] No leaks or errors under
-- [x] Pull request opened, CI green
-- Next: blocks and `if` / `else`
+### Day 15 - 02.01.2027
+- [ ] Blocks with their own scope
+- [ ] if / else if / else
+- [ ] Tests and docs/language.md updated
+- Next: while
