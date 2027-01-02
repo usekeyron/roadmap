@@ -52,7 +52,7 @@ Some of this work started early, in December 2026.
 ## Day log
 
 ### Day 15 - 02.01.2027
-- [ ] Blocks with their own scope
-- [ ] if / else if / else
-- [ ] Tests and docs/language.md updated
+- [x] Blocks with their own scope
+- [x] if / else if / else
+- [x] Tests and docs/language.md updated
 - Next: while
